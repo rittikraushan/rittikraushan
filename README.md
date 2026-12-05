@@ -16,7 +16,7 @@ Computer Science student exploring **AI and Machine Learning**. Focusing on prac
 | Project | Contribution | Status |
 | --- | --- | --- |
 | [Gravitas](https://github.com/udaysharmadev/Gravitas) | Fixed Windows file-locking in the evidence ledger with a shared cross-platform `file_lock()` - [PR #135](https://github.com/udaysharmadev/Gravitas/pull/135) carried into [PR #161](https://github.com/udaysharmadev/Gravitas/pull/161) and merged into `main` - [commit](https://github.com/udaysharmadev/Gravitas/commit/05ee836fe375683bd8b7f8225305a6e216ad6307) | Merged |
-| [Gravitas](https://github.com/udaysharmadev/Gravitas) | Scoped directory exclusions to paths relative to the repo root - [PR #166](https://github.com/udaysharmadev/Gravitas/pull/166) | Open |
+| [Gravitas](https://github.com/udaysharmadev/Gravitas) | Scoped directory exclusions to paths relative to the repo root - [PR #166](https://github.com/udaysharmadev/Gravitas/pull/166) | Merged |
 
 ## Tech Stack
 <p>
