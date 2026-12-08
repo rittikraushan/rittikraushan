@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://rittikraushan.xyz"><img src="https://img.shields.io/badge/Portfolio-rittikraushan.xyz-0f2027?style=for-the-badge" /></a>
   <a href="https://www.linkedin.com/in/rittikraushan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/rittikraushan"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+  <!-- <a href="https://leetcode.com/u/rittikraushan"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a> -->
   <a href="mailto:rittik.raushan21@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
