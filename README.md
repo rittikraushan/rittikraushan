@@ -11,18 +11,6 @@
 ## About Me
 Computer Science student exploring **AI and Machine Learning**. Focusing on practical coding and problem solving, and Learning best by building real-world projects, improving step by step.
 
-## Open Source Contributions
-
-| Project | Contribution | Status |
-| --- | --- | --- |
-| [Gravitas](https://github.com/udaysharmadev/Gravitas) | Fixed Windows file-locking in the evidence ledger with a shared cross-platform `file_lock()` - [PR #135](https://github.com/udaysharmadev/Gravitas/pull/135) carried into [PR #161](https://github.com/udaysharmadev/Gravitas/pull/161) and merged into `main` - [commit](https://github.com/udaysharmadev/Gravitas/commit/05ee836fe375683bd8b7f8225305a6e216ad6307) | Merged |
-| [Gravitas](https://github.com/udaysharmadev/Gravitas) | Scoped directory exclusions to paths relative to the repo root - [PR #166](https://github.com/udaysharmadev/Gravitas/pull/166) | Merged |
-| [google/benchmark](https://github.com/google/benchmark) | Removed deprecated `argparse.FileType` from `tools/compare.py` - [PR #2413](https://github.com/google/benchmark/pull/2413) | Merged |
-| [opencv](https://github.com/opencv/opencv) | Fixed Kanji length bit width for QR versions 27-40 in `QRCodeEncoderImpl::encodeKanji` - [PR #31447](https://github.com/opencv/opencv/pull/31447) | Merged |
-| [opencv](https://github.com/opencv/opencv) | Backported the Kanji length bit width fix for QR versions 27-40 to the `4.x` branch - [PR #31462](https://github.com/opencv/opencv/pull/31462) | Merged |
-| [scikit-learn-in-rust](https://github.com/dmoliveira/scikit-learn-in-rust) | Fixed `random_state=None` handling in `TruncatedSVD`, `IterativeImputer`, and tree estimators, plus a Windows int32 overflow in `_seed(None)` - [PR #33](https://github.com/dmoliveira/scikit-learn-in-rust/pull/33) | Merged |
-| [rscode](https://github.com/rokartur/rscode) | Removed a stray merge-conflict note committed to the end of `README.md` - [PR #501](https://github.com/rokartur/rscode/pull/501) | Merged |
-
 ## Tech Stack
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
